@@ -1,0 +1,25 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Build outputs
+bin/
+build/
+dist/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Logs and local config
+*.log
+.env
+.env.*
+!.env.example
